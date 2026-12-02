@@ -104,4 +104,12 @@ Meta funciona mejor que Google para la formación porque permite mostrar el curs
 | 4 | Costo por conversión: consultorio < $25.000 por WhatsApp; curso < $70.000 por formulario | Si una campaña lo cumple, subir su presupuesto +50% y bajar la otra. |
 | mensual | Meta: frecuencia < 3, CTR > 1%, costo por Lead | Cambiar creativos cuando la frecuencia pase de 3. |
 
+### Estado actual (8 nov 2026)
+- Campaña **"Consultorio Medellín - Búsqueda"** publicada: Búsqueda, Clientes potenciales, Maximizar clics (CPC máx. $2.000), solo Red de Búsqueda, Medellín + Envigado + Sabaneta + Itagüí + Bello ("Presencia"), lun–sáb 7:00–20:00, $2.000/día, 18 palabras clave en un grupo, 1 anuncio responsivo con llamada y textos destacados. IA Max apagado.
+- Conversiones creadas en Google Ads y conectadas al sitio (`js/config.js` → `tracking`): ID `AW-18563882286`; etiquetas Whatsapp `ybcpCIqlz7QdEK66-ZNF` ($65.000, todas), Llamada `-f37CI2lz7QdEK66-ZNF` ($65.000, todas), Formulario fisio 2.0 `Oun7CJClz7QdEK66-ZNF` ($350.000, una).
+- Pendiente: pausar la campaña Performance Max "Campaign #1"; cargar la lista de palabras negativas (§1); agregar vínculos a sitios si no quedaron guardados; campaña de Búsqueda para FISIO 2.0 (§2).
+
+### Cambiar la puja a "Maximizar conversiones" (cuando haya ≥15 conversiones o 3 semanas)
+Campaña → Configuración de la campaña → fila **Ofertas** → "Cambiar estrategia de oferta" → **Maximizar conversiones** → sin CPA objetivo las dos primeras semanas → Guardar. Google reentra en aprendizaje ~7 días. Si a los 15 días el costo por conversión empeora, volver a Maximizar clics por el mismo camino.
+
 **Reglas de oro:** nunca activar "Red de Display" ni "Partners de búsqueda" en Búsqueda; revisar que el número de WhatsApp y el formulario funcionen antes de pautar; que la fecha y el valor del curso del anuncio coincidan siempre con los del sitio (`js/config.js`).
